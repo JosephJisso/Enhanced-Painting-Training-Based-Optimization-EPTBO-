@@ -427,26 +427,3 @@ Reduce `--n_jobs` to 1 to disable parallelism: `python run_all.py --n_jobs 1`.
 
 ---
 
-## 13. Citation
-
-If you use this code, please cite the original PTBO paper:
-
-```
-@article{amin2025ptbo,
-  title   = {Painting Training Based Optimization},
-  author  = {Amin, ... and Dehghani, ...},
-  journal = {Engineering, Technology \& Applied Science Research (ETASR)},
-  volume  = {15},
-  number  = {2},
-  year    = {2025}
-}
-```
-
-And the EPTBO extension (your work):
-```
-@article{yourname2025eptbo,
-  title   = {Enhanced Painting Training Based Optimization},
-  author  = {Your Name},
-  year    = {2025}
-}
-```
